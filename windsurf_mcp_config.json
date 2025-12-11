@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "employee-server": {
+            "command": "node",
+            "args": [
+                "c:\\Users\\HP\\Desktop\\http\\src\\bridge.js"
+            ],
+            "env": {
+                "PATH": "c:\\Users\\HP\\Desktop\\http\\node_modules\\.bin;%PATH%"
+            }
+        }
+    }
+}

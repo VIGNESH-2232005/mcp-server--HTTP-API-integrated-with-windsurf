@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+bridge.log
+bridge_debug.log
